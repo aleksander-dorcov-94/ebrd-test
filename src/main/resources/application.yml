@@ -1,0 +1,15 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    username: test
+    password: test
+    url: jdbc:postgresql://localhost:5432/test
+  docker:
+    compose:
+      enabled: true
+      skip:
+        in-tests: false
+      lifecycle-management: start_only

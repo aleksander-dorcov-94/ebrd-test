@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+</head>
+<body>
+<h1>Form</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multi-File Upload</title>
+</head>
+<body>
+
+<h1>Upload Multiple Files to a Group</h1>
+
+<!-- The three most important parts of this <form> tag are:
+     1. action="/uploader"      -> The endpoint to send the data to.
+     2. method="post"           -> The HTTP method to use.
+     3. enctype="multipart/form-data" -> The encoding type, MANDATORY for files.
+-->
+<form action="http://localhost:8080/uploader" method="post" enctype="multipart/form-data">
+
+    <div>
+        <label for="group-input">File Group:</label>
+        <!-- This input corresponds to the "fileGroup" part of the request. -->
+        <!-- We'll pre-fill it with "documents" to match your example. -->
+        <input type="text" id="group-input" name="fileGroup" value="documentsss">
+    </div>
+
+    <br>
+
+    <div>
+        <label for="files-input">Select Files:</label>
+        <!-- This input corresponds to the "files" parts of the request. -->
+        <!-- The "multiple" attribute is the key that allows selecting more than one file. -->
+        <input type="file" id="files-input" name="files" multiple>
+    </div>
+
+    <br>
+
+    <button type="submit">Upload</button>
+
+</form>
+
+</body>
+</html>
+</body>
+</html>
